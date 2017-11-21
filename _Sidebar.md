@@ -1,4 +1,4 @@
-* Comparers
+* [Comparers](https://github.com/TomasBouda/Shadowgem/wiki/Comparers)
 * Enums
 * Extensions
     * String
