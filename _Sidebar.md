@@ -1,1 +1,11 @@
-* # Extensions
+* Comparers
+* Enums
+* Extensions
+    * String
+        * Encription
+    * Type
+* Files
+* Helpers
+* Logging
+* Properties
+* Win
