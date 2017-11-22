@@ -2,7 +2,7 @@
 * [Enums](https://github.com/TomasBouda/Shadowgem/wiki/Enums)
 * [Extensions](https://github.com/TomasBouda/Shadowgem/wiki/Extensions)
     * [String](https://github.com/TomasBouda/Shadowgem/wiki/Extensions.String)
-        * [Encription](https://github.com/TomasBouda/Shadowgem/wiki/Extensions.String.Encription)
+        * [Encription](https://github.com/TomasBouda/Shadowgem/wiki/String.Encription)
     * [Type](https://github.com/TomasBouda/Shadowgem/wiki/Extensions.TypeRelated)
 * [Files](https://github.com/TomasBouda/Shadowgem/wiki/Files)
 * [Helpers](https://github.com/TomasBouda/Shadowgem/wiki/Helpers)
