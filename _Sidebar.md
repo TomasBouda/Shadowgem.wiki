@@ -1,11 +1,10 @@
 * [Comparers](https://github.com/TomasBouda/Shadowgem/wiki/Comparers)
-* Enums
-* Extensions
-    * String
-        * Encription
-    * Type
-* Files
-* Helpers
-* Logging
-* Properties
-* Win
+* [Enums](https://github.com/TomasBouda/Shadowgem/wiki/Enums)
+* [Extensions](https://github.com/TomasBouda/Shadowgem/wiki/Extensions)
+    * [String](https://github.com/TomasBouda/Shadowgem/wiki/Extensions.String)
+        * [Encription](https://github.com/TomasBouda/Shadowgem/wiki/Extensions.String.Encription)
+    * [Type](https://github.com/TomasBouda/Shadowgem/wiki/Extensions.TypeRelated)
+* [Files](https://github.com/TomasBouda/Shadowgem/wiki/Files)
+* [Helpers](https://github.com/TomasBouda/Shadowgem/wiki/Helpers)
+* [Logging](https://github.com/TomasBouda/Shadowgem/wiki/Logging)
+* [Win](https://github.com/TomasBouda/Shadowgem/wiki/Win)
